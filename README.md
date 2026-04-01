@@ -1,7 +1,4 @@
 ### <h1 align="center">Hello, I'm Felipe 👋</h1>
-
-<img src="https://uploaddeimagens.com.br/images/003/073/061/full/computer-illustration.png?1612731879" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
-
 <p align="left">
 
   <p>Currently studying at Unifesp - SJC.<br>I can work with:</p>
