@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/felipeestevanatto/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://getrandel.com/"><img src="https://img.shields.io/badge/Randel-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Randel"></a>
-  <a href="https://cegi.unifesp.br/"><img src="https://img.shields.io/badge/CEGI_Games_Portal-1E3A8A?style=for-the-badge&logo=itchdotio&logoColor=white" alt="CEGI Games Portal"></a>
 </p>
 
 ---
