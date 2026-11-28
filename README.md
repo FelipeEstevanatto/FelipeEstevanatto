@@ -36,8 +36,3 @@
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,bun,ts,js,vue,angular,react,go,python,mysql,docker,linux,git,tailwind,html,css&perline=9" alt="Tech stack: PHP, Laravel, Node.js, Bun, TypeScript, JavaScript, Vue, Angular, React, Go, Python, MySQL, Docker, Linux, Git, Tailwind, HTML, CSS">
 </p>
 
----
-
-<p align="center">
-  Let's connect on <a href="https://www.linkedin.com/in/felipeestevanatto/">LinkedIn</a>.
-</p>
