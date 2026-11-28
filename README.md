@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full Stack Developer</b> · PHP/Laravel · Node.js · Vue · TypeScript · Go<br>
-  I build web products, SaaS platforms and privacy-first tools — from São José dos Campos, Brazil 🇧🇷
+  I build web products, SaaS platforms and privacy-first tools from São José dos Campos, Brazil 🇧🇷
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ### About me
 
-- 🛠️ **Founder & Full Stack Developer** at G2F Digital Solutions — custom web products for small businesses, from requirements to deployment
+- 🛠️ **Founder & Full Stack Developer** at G2F Digital Solutions, building custom web products for small businesses, from requirements to deployment
 - 🎮 **Web Developer** at CEGI ICT-UNIFESP, where I built [cegi.unifesp.br](https://cegi.unifesp.br/), a portal for 20+ educational games on Sign Language, accessibility and education
 - 🚀 Helped create **[Randel](https://getrandel.com/)**, a white-label community management platform (product, DevOps and full stack)
 - 🎓 B.Sc. in Science & Technology at **UNIFESP** · Advanced English (Cambridge B2 First)
